@@ -5,7 +5,7 @@
 -- 1. KHỞI TẠO THƯ VIỆN UI
 -- Hãy đảm bảo đường dẫn này còn hoạt động. Nếu lỗi 404, hãy tìm link source.lua mới nhất.
 local Lib = loadstring(game:HttpGet("https://raw.githubusercontent.com/xHeptacorp/Kavo-UI-Library/main/source.lua"))()
-local Win = Lib.CreateLib("Fiz Lag Hub 🚀", "DarkTheme")
+local Win = Lib.CreateLib("Bunny Hub 🐰", "DarkTheme")
 
 -- BIẾN TOÀN CỤC (GLOBAL VARIABLES)
 local flying = false
