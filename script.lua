@@ -1,5 +1,5 @@
 local Lib = loadstring(game:HttpGet("https://raw.githubusercontent.com/xHeptacorp/Kavo-UI-Library/main/source.lua"))()
-local Win = Lib.CreateLib("Fix Lag Hub 🚀", "DarkTheme")
+local Win = Lib.CreateLib("Fiz Lag Hub 🚀", "DarkTheme")
 
 -- TAB 1: FIX LAG
 local LagTab = Win:NewTab("Fix Lag")
